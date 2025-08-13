@@ -23,6 +23,11 @@
     <link href="assets/css/odometer-theme-default.css" rel="stylesheet">
     <link href="assets/sass/style.css" rel="stylesheet">
     <style>
+           .menu-item-has-children > a::after {
+    content: " ▼";
+    font-size: 0.7em;
+    margin-left: 5px;
+           }
 @media (max-width: 767px) {
     #header {
         display: none !important;
@@ -145,7 +150,7 @@
                                 </ul> -->
                             </li>
                             <li><a href="#link">Technology</a></li>
-                            <li class="menu-item-has-children">
+                            <li class="">
                                 <a href="#">Resources</a>
                                 <!-- <ul class="sub-menu">
                                     <li><a href="shop.html">Shop</a></li>
@@ -161,12 +166,15 @@
                             </li>
                             <li class="menu-item-has-children">
                                 <a href="service.html">Service</a>
-                                <!-- <ul class="sub-menu">
-                                    <li><a href="service.html">Service Style 1</a></li>
-                                    <li><a href="service-s2.html">Service Style 2</a></li>
-                                    <li><a href="service-s3.html">Service Style 3</a></li>
-                                    <li><a href="service-single.html">Service Single</a></li>
-                                </ul> -->
+                                <ul class="sub-menu">
+                                    <li><a href="ptl.html">Part Truckload (PTL) Services</a></li>
+                                    <li><a href="c&f.html">C&F Services</a></li>
+                                    <li><a href="freight.html">Freight Forwarding Services</a></li>
+                                    <li><a href="customs.html">Customs & Compliance</a></li>
+                                    <li><a href="warehousing.html">Warehousing & Distribution</a></li>
+                                    <li><a href="value.html">Value-Added Logistics Services</a></li>
+                                    <li><a href="consultancy.html">Consultancy & Advisory</a></li>
+                                </ul>
                             </li>
                             <!-- <li class="menu-item-has-children">
                                 <a href="#">Project</a> -->
