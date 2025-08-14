@@ -267,12 +267,399 @@
 
 
 
+<style>
+
+.main-banner {
+    height: 70vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 40px;
+    color: white;
+    position: relative;
+}
+
+.main-banner::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 0;
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.banner-content h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.banner-content h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 10px;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .main-banner {
+        height: 50vh;
+        padding: 15px;
+    }
+    .banner-content h1 {
+        font-size: 1.8rem;
+    }
+    .banner-content h2 {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-banner {
+        height: 15vh;
+        padding: 15px;
+    }
+    .banner-content h1 {
+        font-size: 1.5rem;
+    }
+    .banner-content h2 {
+        font-size: 0.9rem;
+    }
+}
+</style>
+
+<section class="main-banner" style="background: url('./assets/images/ab49.jpeg') center/cover no-repeat;">
+    <div class="banner-content">
+        <h2>WE ARE DPO</h2>
+        <h1>CONSULTANCY & ADVISORY<br>SERVICE PROVIDER IN INDIA</h1>
+    </div>
+</section>
+
+
+
+
+
+<style>
+    
+.ptl-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Left content */
+.ptl-content {
+    flex: 1 1 500px;
+    max-width: 600px;
+}
+
+.ptl-content h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.ptl-content .tagline {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #191e60;
+    margin-bottom: 15px;
+}
+
+.ptl-content p {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Right image */
+.ptl-image {
+    flex: 1 1 400px;
+    max-width: 500px;
+}
+
+.ptl-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .ptl-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+                margin-bottom: -140px;
+    }
+    .ptl-content h2 {
+        font-size: 1.6rem;
+    }
+    .ptl-content .tagline {
+        font-size: 1rem;
+    }
+}
+</style>
+
+<section class="ptl-section">
+    <div class="ptl-content">
+        <h2>Consultancy & Advisory Services</h2>
+        <!-- <p class="tagline">“Pay Only for the Space You Use – Faster, Safer, Smarter Freight Across India”</p> -->
+        <p>
+            <strong>Consultancy & Advisory Services</strong> offer professional expertise to help businesses navigate complex challenges, make informed decisions, and achieve long-term objectives. These services involve evaluating current business processes, identifying inefficiencies, and recommending practical, customized solutions. With in-depth industry knowledge and analytical skills, consultants guide organizations toward improved performance, cost savings, and stronger market positioning.
+        </p>
+        <p>
+          In today’s rapidly evolving business environment, Consultancy & Advisory Services are essential for staying competitive and future-ready. By providing clear insights, actionable plans, and ongoing support, these services enable companies to adapt quickly and achieve sustainable growth.
+        </p>
+    </div>
+    <div class="ptl-image">
+        <img src="./assets/images/ab40.webp" alt="PTL Services">
+    </div>
+</section>
+
+
+
+
+<style>
+.freight-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.freight-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+.freight-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.freight-card {
+    background: #fff;
+    flex: 1 1 calc(33.333% - 20px);
+    max-width: calc(33.333% - 20px);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.freight-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.freight-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.freight-card h3 {
+    font-size: 1.2rem;
+    color: #191e60;
+    padding: 15px 15px 0;
+}
+
+.freight-card p {
+    padding: 0 15px 15px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Center last card if odd number */
+.freight-cards:has(.freight-card:last-child:nth-child(odd)) {
+    justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .freight-card {
+        flex: 1 1 calc(50% - 20px);
+        max-width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 600px) {
+    .freight-card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
+</style>
+
+<section class="freight-section">
+    <h2>DPO's Consultancy & Advisory Services</h2>
+    <!-- <div class="freight-cards">
+        <div class="freight-card">
+            <img src="./assets/images/ab36.jpg" alt="Sea Freight">
+            <h3>Packaging & Re-packing </h3>
+            <p>Palletizing, shrink-wrapping, labelling.</p>
+        </div>
+        <div class="freight-card">
+            <img src="./assets/images/ab37.jpg" alt="Air Freight">
+            <h3>Kitting & Assembly </h3>
+            <p>Combining multiple SKUs for final delivery.</p>
+        </div>
+        <div class="freight-card">
+            <img src="./assets/images/ab38.jpg" alt="Road Freight">
+            <h3>Last-Mile Delivery </h3>
+            <p>Urban distribution for retail/e-commerce.</p>
+        </div>
+        <div class="freight-card">
+            <img src="./assets/images/ab39.webp" alt="Rail Freight">
+            <h3>Reverse Logistics </h3>
+            <p>Returns handling, recycling, and disposal.</p>
+        </div> -->
+        <!-- <div class="freight-card">
+            <img src="./assets/images/ab18.jpg" alt="Multimodal Transport">
+            <h3>Multimodal Transport</h3>
+            <p>Combining air, sea, road, and rail for maximum efficiency.</p>
+        </div>
+        <div class="freight-card">
+            <img src="./assets/images/ab19.jpg" alt="Project Cargo">
+            <h3>Project Cargo & ODC</h3>
+            <p>Special handling for heavy, oversized, and complex shipments.</p>
+        </div> -->
+        <!-- <div class="freight-card">
+            <img src="./assets/images/ab32.jpg" alt="Bulk Cargo">
+            <h3>FTWZ Storage & Re-export Services</h3>
+            <p>FTWZ offers tax-free storage and smooth re-exports.</p>
+        </div> -->
+    <!-- </div> -->
+</section>
 
 
 
 
 
 
+
+<style>
+    .consultancy-section {
+    background: #f8f9fa;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.consultancy-section h2 {
+    text-align: center;
+    color: #003366;
+    margin-bottom: 25px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card-content h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #005599;
+}
+
+.card-content ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.card-content ul li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 600px) {
+    .card img {
+        height: 150px;
+    }
+}
+
+</style>
+
+
+<section class="consultancy-section">
+    <h2>Consultancy & Advisory: Foreign Trade Policy & DGFT Advisory</h2>
+
+    <div class="card-container">
+        <!-- Export Incentive Schemes -->
+        <div class="card">
+            <img src="./assets/images/ab42.jpeg" alt="Export Incentives">
+            <div class="card-content">
+                <h3>Export Incentive Schemes</h3>
+                <ul>
+                    <li>Duty Drawback</li>
+                    <li>RoDTEP (Remission of Duties)</li>
+                    <li>RoSCTL for textiles/apparel</li>
+                    <li>EPCG Scheme – duty-free capital goods</li>
+                    <li>Advance Authorization – duty-free raw materials</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Import Facilitation -->
+        <div class="card">
+            <img src="./assets/images/ab43.jpg" alt="Import Facilitation">
+            <div class="card-content">
+                <h3>Import Facilitation</h3>
+                <ul>
+                    <li>Project Import Scheme advisory</li>
+                    <li>Preferential & Free Trade Agreements benefits</li>
+                    <li>HS Code classification & duty optimization</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
 
 
 
@@ -299,7 +686,11 @@
                 font-size: 14px; 
     }
 }
-
+@media (max-width: 768px) {
+    .mobile-padding {
+        padding-left: 45px !important;
+    }
+}
 
 </style>
 
@@ -328,7 +719,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                 </div>
 
                 <!-- Our Services Widget -->
-                <div class="col col-lg-3 col-md-6 col-sm-12 col-12" style="padding: 15px;">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12 mobile-padding" style="padding: 15px;">
                     <div class="widget link-widget">
                         <div class="widget-title">
                             <h3>Our Services</h3>
@@ -344,7 +735,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                 </div>
 
                 <!-- Navigation Widget -->
-                <div class="col col-lg-3 col-md-6 col-sm-12 col-12" style="padding: 15px;">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12 mobile-padding" style="padding: 15px;">
                     <div class="widget link-widget">
                         <div class="widget-title">
                             <h3>Contact Us
@@ -353,7 +744,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                         </div>
                         <div class="contact-info">
                             <strong>Corporate Address: <br></strong> SF-82, SS omnia Mall Sector-86, Gurgaon <br>Pincode- 122004 <br>
-                            <strong>Contact No.: <br></strong> 7042938585 <br>
+                            <strong>Contact No.:</strong> 7042938585 <br>
                             <strong>Email: <br></strong> sales@dpologistics.com <br> info@dpologistics.com
                             <!-- <li><a href="#link">Technology</a></li>
                             <li><a href="#link">Resources</a></li>

@@ -264,20 +264,23 @@
     </nav>
 </div>
 
+
+
+
 <style>
 
-.hero {
-    height: 100vh;
+.cf-hero {
+        height: 70vh;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    padding: 20px;
+    padding: 40px;
     color: white;
     position: relative;
 }
 
-.hero::before {
+.cf-hero::before {
     content: "";
     position: absolute;
     top: 0; left: 0;
@@ -286,20 +289,20 @@
     z-index: 0;
 }
 
-.hero-content {
+.cf-hero-content {
     position: relative;
     z-index: 1;
     max-width: 600px;
 }
 
-.hero-content h2 {
+.cf-hero-content h2 {
     font-size: 1.2rem;
     font-weight: 600;
     letter-spacing: 1px;
     color: white;
 }
 
-.hero-content h1 {
+.cf-hero-content h1 {
     font-size: 2.5rem;
     font-weight: 800;
     line-height: 1.2;
@@ -308,34 +311,34 @@
 }
 
 @media (max-width: 768px) {
-    .hero {
+    .cf-hero {
         height: 50vh;
         padding: 15px;
     }
-    .hero-content h1 {
+    .cf-hero-content h1 {
         font-size: 1.8rem;
     }
-    .hero-content h2 {
+    .cf-hero-content h2 {
         font-size: 1rem;
     }
 }
 
 @media (max-width: 480px) {
-    .hero {
-                height: 30vh;
-        padding: 10px;
+    .cf-hero {
+        height: 25vh;
+        padding: 15px;
     }
-    .hero-content h1 {
+    .cf-hero-content h1 {
         font-size: 1.5rem;
     }
-    .hero-content h2 {
+    .cf-hero-content h2 {
         font-size: 0.9rem;
     }
 }
 </style>
 
-<section class="hero" style="background: url('./assets/images/a10.webp') center/cover no-repeat;">
-    <div class="hero-content">
+<section class="cf-hero" style="background: url('./assets/images/ab44.jpg') center/cover no-repeat;">
+    <div class="cf-hero-content">
         <h2>WE ARE DPO</h2>
         <h1>CARRYING & FORWARDING (C&F)<br>SERVICE PROVIDER IN INDIA</h1>
     </div>
@@ -369,7 +372,7 @@
 .ptl-content .tagline {
     font-size: 1.1rem;
     font-style: italic;
-    color: #ff6600;
+    color: #191e60;
     margin-bottom: 15px;
 }
 
@@ -505,6 +508,7 @@
 </style>
 
 <section class="ptl-model">
+   <br><br>
     <h2>DPO’s C&F SERVICES</h2>
 
     <!-- Row 1: Image Left, Content Right -->
@@ -570,15 +574,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
 <style>
 /* Desktop view */
 .contact-info {
@@ -592,7 +587,11 @@
                 font-size: 14px; 
     }
 }
-
+@media (max-width: 768px) {
+    .mobile-padding {
+        padding-left: 45px !important;
+    }
+}
 
 </style>
 
@@ -621,7 +620,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                 </div>
 
                 <!-- Our Services Widget -->
-                <div class="col col-lg-3 col-md-6 col-sm-12 col-12" style="padding: 15px;">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12 mobile-padding" style="padding: 15px;">
                     <div class="widget link-widget">
                         <div class="widget-title">
                             <h3>Our Services</h3>
@@ -637,7 +636,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                 </div>
 
                 <!-- Navigation Widget -->
-                <div class="col col-lg-3 col-md-6 col-sm-12 col-12" style="padding: 15px;">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12 mobile-padding" style="padding: 15px;">
                     <div class="widget link-widget">
                         <div class="widget-title">
                             <h3>Contact Us
@@ -646,7 +645,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                         </div>
                         <div class="contact-info">
                             <strong>Corporate Address: <br></strong> SF-82, SS omnia Mall Sector-86, Gurgaon <br>Pincode- 122004 <br>
-                            <strong>Contact No.: <br></strong> 7042938585 <br>
+                            <strong>Contact No.:</strong> 7042938585 <br>
                             <strong>Email: <br></strong> sales@dpologistics.com <br> info@dpologistics.com
                             <!-- <li><a href="#link">Technology</a></li>
                             <li><a href="#link">Resources</a></li>

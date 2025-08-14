@@ -268,12 +268,12 @@
 <style>
 
 .hero {
-    height: 100vh;
+    height: 70vh;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    padding: 20px;
+    padding: 45px;
     color: white;
     position: relative;
 }
@@ -324,7 +324,7 @@
 @media (max-width: 480px) {
     .hero {
                 height: 30vh;
-        padding: 10px;
+        padding: 25px;
     }
     .hero-content h1 {
         font-size: 1.5rem;
@@ -371,8 +371,8 @@
 
 .ptl-content .tagline {
     font-size: 1.1rem;
-    font-style: italic;
-    color: #ff6600;
+    /* font-style:; */
+    color: #191e60;
     margin-bottom: 15px;
 }
 
@@ -413,7 +413,7 @@
 <section class="ptl-section">
     <div class="ptl-content">
         <h2>Part Truckload (PTL) Services</h2>
-        <p class="tagline">“Pay Only for the Space You Use – Faster, Safer, Smarter Freight Across India”</p>
+        <p class="tagline"><strong>“Pay Only for the Space You Use Faster, Safer, Smarter Freight Across India”</strong></p>
         <p>
             Our Part Truckload (PTL) services are designed for businesses and individuals who need to move smaller shipments 
             without booking an entire truck. This service allows you to share space with other shipments, ensuring cost savings 
@@ -737,10 +737,6 @@
 
 
 
-
-
-
-
 <style>
 /* Desktop view */
 .contact-info {
@@ -754,7 +750,11 @@
                 font-size: 14px; 
     }
 }
-
+@media (max-width: 768px) {
+    .mobile-padding {
+        padding-left: 45px !important;
+    }
+}
 
 </style>
 
@@ -783,7 +783,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                 </div>
 
                 <!-- Our Services Widget -->
-                <div class="col col-lg-3 col-md-6 col-sm-12 col-12" style="padding: 15px;">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12 mobile-padding" style="padding: 15px;">
                     <div class="widget link-widget">
                         <div class="widget-title">
                             <h3>Our Services</h3>
@@ -799,7 +799,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                 </div>
 
                 <!-- Navigation Widget -->
-                <div class="col col-lg-3 col-md-6 col-sm-12 col-12" style="padding: 15px;">
+                <div class="col col-lg-3 col-md-6 col-sm-12 col-12 mobile-padding" style="padding: 15px;">
                     <div class="widget link-widget">
                         <div class="widget-title">
                             <h3>Contact Us
@@ -808,7 +808,7 @@ Our approach is built on collaboration, innovation, and trust ensuring that ever
                         </div>
                         <div class="contact-info">
                             <strong>Corporate Address: <br></strong> SF-82, SS omnia Mall Sector-86, Gurgaon <br>Pincode- 122004 <br>
-                            <strong>Contact No.: <br></strong> 7042938585 <br>
+                            <strong>Contact No.:</strong> 7042938585 <br>
                             <strong>Email: <br></strong> sales@dpologistics.com <br> info@dpologistics.com
                             <!-- <li><a href="#link">Technology</a></li>
                             <li><a href="#link">Resources</a></li>
